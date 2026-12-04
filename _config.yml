@@ -12,7 +12,7 @@ minima:
   skin: classic
 
 header_pages:
-  - about.md
   - posts.md
+  - about.md
 
 markdown: kramdown
