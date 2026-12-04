@@ -9,8 +9,7 @@ title: Home
   &amp; everything in between.</h1>
 
   <p class="hero-description">
-    A collection of thoughts, experiences,
-    discoveries and things worth remembering.
+    Ideas, thoughts and evreything in between.
   </p>
 </div>
 
