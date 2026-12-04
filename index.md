@@ -1,13 +1,20 @@
-
 ---
 layout: home
-title: Welcome
+title: Home
 ---
 
-# Welcome to my blog
+<div class="hero">
+  <p class="eyebrow">A PERSONAL JOURNAL</p>
 
-Hello and welcome!
+  <h1>Ideas, observations<br>
+  &amp; everything in between.</h1>
 
-This is my little corner of the internet where I'll be sharing thoughts, ideas and things I find interesting.
+  <p class="hero-description">
+    A collection of thoughts, experiences,
+    discoveries and things worth remembering.
+  </p>
+</div>
 
-Thanks for stopping by.
+<div class="section-heading">
+  <span>LATEST WRITING</span>
+</div>
