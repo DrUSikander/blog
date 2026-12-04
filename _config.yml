@@ -1,12 +1,19 @@
-title: blog
-description: My personal blog
+title: Blog
+description: Thoughts, notes, and ideas
 theme: minima
 
 url: ""
 baseurl: "/blog"
 
 author:
-  name: ""
+  name: "Usman Sikander"
 
 # Build settings
 markdown: kramdown
+
+# Minima settings
+minima:
+  skin: classic
+
+header_pages:
+  - about.md
