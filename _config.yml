@@ -1,3 +1,12 @@
-title: Blog
-description: A simple, minimal personal website
+title: blog
+description: My personal blog
 theme: minima
+
+url: ""
+baseurl: "/blog"
+
+author:
+  name: ""
+
+# Build settings
+markdown: kramdown
