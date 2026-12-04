@@ -1,6 +1,6 @@
-
 ---
-layout: page
-title: Posts
-permalink: /posts/
+layout: post
+title: "My First Blog Post"
+date: 2026-12-04
+categories: personal
 ---
