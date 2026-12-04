@@ -124,9 +124,10 @@ a:hover {
 }
 
 
-/* Minimal footer */
+/* Minimal copyright footer */
 
 .site-footer {
+  display: block;
   border-top: 1px solid #deddd6;
   background: #f8f7f3;
   padding: 0;
