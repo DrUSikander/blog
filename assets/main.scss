@@ -123,6 +123,24 @@ a:hover {
   text-decoration: none;
 }
 
+
+/* Minimal footer */
+
+.site-footer {
+  border-top: 1px solid #deddd6;
+  background: #f8f7f3;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 22px 0;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  color: #89877d;
+}
+
 /* Mobile */
 
 @media screen and (max-width: 600px) {
