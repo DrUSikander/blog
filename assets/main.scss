@@ -126,64 +126,16 @@ a:hover {
 .site-footer {
   border-top: 1px solid #deddd6;
   background: #f8f7f3;
-}
-
-.footer-heading {
-  font-family: Georgia, serif;
-  color: #292a27;
-}
-
-/* Custom footer */
-
-.custom-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  padding: 35px 0;
-  gap: 25px;
-}
-
-.footer-brand {
-  font-family: Georgia, serif;
-  font-size: 24px;
-  font-weight: bold;
-  color: #292a27;
-}
-
-.custom-footer p {
-  font-size: 13px;
-  color: #89877d;
-  margin-top: 8px;
-}
-
-.footer-links {
-  display: flex;
-  gap: 22px;
-}
-
-.footer-links a {
-  font-size: 13px;
-  color: #686d60;
+  padding: 0;
 }
 
 .footer-bottom {
-  border-top: 1px solid #deddd6;
-  padding: 20px 0;
-  font-size: 11px;
-  color: #89877d;
-}
-
-/* Copyright */
-
-.site-footer::after {
-  content: "© 2026 DrUSikander. All rights reserved.";
-  display: block;
   text-align: center;
-  border-top: 1px solid #deddd6;
-  padding: 18px 15px;
-  color: #89877d;
+  border-top: 0;
+  padding: 22px 0;
   font-size: 11px;
   letter-spacing: 0.5px;
+  color: #89877d;
 }
 
 /* Mobile */
@@ -199,9 +151,5 @@ a:hover {
 
   .page-content {
     padding-top: 35px;
-  }
-
-  .custom-footer {
-    flex-direction: column;
   }
 }
