@@ -1,19 +1,17 @@
-title: Blog
-description: Thoughts, notes, and ideas
+title: blog
+description: Ideas, observations and everything in between
 theme: minima
 
-url: ""
+url: "https://DrUSikander.github.io"
 baseurl: "/blog"
 
 author:
-  name: "Usman Sikander"
+  name: "DrUSikander"
 
-# Build settings
-markdown: kramdown
-
-# Minima settings
 minima:
   skin: classic
 
 header_pages:
   - about.md
+
+markdown: kramdown
