@@ -4,7 +4,6 @@ title: Home
 ---
 
 <div class="hero">
-  <p class="eyebrow">A PERSONAL JOURNAL</p>
 
   <h1>Ideas, observations<br>
   &amp; everything in between.</h1>
