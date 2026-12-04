@@ -1,15 +1,13 @@
 title: Uzzy Blogs
 description: Thoughts, notes, and everything in between
-theme: minima
+
+theme: jekyll-theme-minimal
 
 url: "https://DrUSikander.github.io"
 baseurl: "/blog"
 
 author:
   name: "DrUSikander"
-
-minima:
-  skin: classic
 
 header_pages:
   - posts.md
