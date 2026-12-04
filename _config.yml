@@ -1,0 +1,16 @@
+title: Uzzy Blogs
+description: Thoughts, notes, and everything in between
+
+theme: minima
+
+url: "https://DrUSikander.github.io"
+baseurl: "/blog"
+
+author:
+  name: "DrUSikander"
+
+header_pages:
+  - about.md
+  - posts.md
+
+markdown: kramdown
