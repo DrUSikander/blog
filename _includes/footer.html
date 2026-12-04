@@ -1,20 +1,13 @@
 <footer class="site-footer">
-  <div class="wrapper">
-    <div class="custom-footer">
-      <div>
-        <span class="footer-brand">Uzzy Blogs</span>
-        <p>Ideas, observations &amp; everything in between.</p>
-      </div>
-
-      <div class="footer-links">
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="https://github.com/DrUSikander">GitHub</a>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      © {{ 'now' | date: "%Y" }} DrUSikander.
-      All rights reserved.
-    </div>
-  </div>
-</footer>
+  <div class="offsite-links">
+    {% if site.footer.has_social %}
+      {% include social.html %}
+    {% endif %}
+  </div><!-- .offsite-links -->
+  <div class="footer-bottom">
+    <div class="site-info">
+      {{ site.footer.content | markdownify }}
+    </div><!-- .site-info -->
+    <a href="#page" id="back-to-top" class="back-to-top"><span class="screen-reader-text">Back to the top </span>&#8593;</a>
+  </div><!-- .footer-bottom -->
+</footer><!-- .site-footer -->
