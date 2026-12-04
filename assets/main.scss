@@ -148,3 +148,51 @@ a:hover {
     padding-top: 35px;
   }
 }
+
+
+/* Custom footer */
+
+.custom-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 35px 0;
+  gap: 25px;
+}
+
+.footer-brand {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #292a27;
+}
+
+.custom-footer p {
+  font-size: 13px;
+  color: #89877d;
+  margin-top: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-links a {
+  font-size: 13px;
+  color: #686d60;
+}
+
+.footer-bottom {
+  border-top: 1px solid #deddd6;
+  padding: 20px 0;
+  font-size: 11px;
+  color: #89877d;
+}
+
+@media (max-width: 600px) {
+  .custom-footer {
+    flex-direction: column;
+  }
+}
+
