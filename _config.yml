@@ -6,8 +6,7 @@ theme: minima
 url: "https://DrUSikander.github.io"
 baseurl: "/blog"
 
-author:
-  name: "DrUSikander"
+author: "DrUSikander"
 
 header_pages:
   - about.md
