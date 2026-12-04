@@ -13,5 +13,6 @@ minima:
 
 header_pages:
   - about.md
+  - posts.md
 
 markdown: kramdown
