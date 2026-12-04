@@ -74,3 +74,94 @@ a:hover {
     padding-top: 35px;
   }
 }
+
+
+/* Homepage introduction */
+
+.hero {
+  padding: 65px 0 75px;
+}
+
+.eyebrow {
+  color: #89877d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: normal;
+  letter-spacing: -1.5px;
+  line-height: 1.25;
+  color: #292a27;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: #77766f;
+  font-size: 16px;
+}
+
+/* Latest writing */
+
+.section-heading {
+  border-top: 1px solid #deddd6;
+  padding-top: 25px;
+  margin-bottom: 30px;
+}
+
+.section-heading span {
+  color: #89877d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.latest-post {
+  padding: 22px 0;
+  border-bottom: 1px solid #deddd6;
+}
+
+.latest-post h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.latest-post h2 a {
+  color: #292a27;
+  text-decoration: none;
+}
+
+.post-meta {
+  color: #89877d;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.post-excerpt {
+  color: #77766f;
+  font-size: 14px;
+}
+
+.read-more {
+  font-size: 13px;
+  text-decoration: none;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+  .hero {
+    padding: 40px 0 55px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
