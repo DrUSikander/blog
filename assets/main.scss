@@ -74,6 +74,8 @@ body {
   font-size: 16px;
 }
 
+/* Section heading */
+
 .section-heading {
   border-top: 1px solid #deddd6;
   padding-top: 25px;
@@ -121,21 +123,16 @@ a:hover {
   text-decoration: none;
 }
 
-/* Footer */
+/* Copyright only */
 
-.site-footer {
-  border-top: 1px solid #deddd6;
-  background: #f8f7f3;
-  padding: 0;
-}
-
-.footer-bottom {
+.copyright {
   text-align: center;
-  border-top: 0;
-  padding: 22px 0;
+  padding: 20px 15px;
+  color: #89877d;
   font-size: 11px;
   letter-spacing: 0.5px;
-  color: #89877d;
+  border-top: 1px solid #deddd6;
+  background: #f8f7f3;
 }
 
 /* Mobile */
