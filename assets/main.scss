@@ -339,8 +339,9 @@ a:hover {
 
 }
 
-
-/* About page with profile photograph */
+/* ========================================
+   10. About page and profile photograph
+======================================== */
 
 .about-layout {
   display: grid;
@@ -362,21 +363,6 @@ a:hover {
   margin-top: 15px;
 }
 
-@media screen and (max-width: 700px) {
-  .about-layout {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .about-photo {
-    grid-row: 1;
-    max-width: 280px;
-    margin: 0 auto;
-  }
-}
-
-/* About page photo caption */
-
 .photo-caption {
   text-align: center;
   color: #999999;
@@ -387,9 +373,24 @@ a:hover {
   width: 100%;
 }
 
-/* Mobile hamburger navigation */
+@media screen and (max-width: 700px) {
 
-/* Mobile hamburger navigation */
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-photo {
+    grid-row: 1;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+}
+
+/* ========================================
+   11. Mobile hamburger navigation
+======================================== */
 
 .site-nav .nav-trigger {
   display: none;
@@ -403,9 +404,9 @@ a:hover {
 
   .site-nav {
     position: absolute;
-    top: 17px;
+    top: 15px;
     right: 20px;
-    background: #ffffff;
+    background: transparent;
     border: none;
     text-align: right;
     z-index: 10;
@@ -413,27 +414,16 @@ a:hover {
 
   .site-nav .menu-icon {
     display: block;
-    width: 24px;
-    padding: 8px;
+    padding: 10px;
     cursor: pointer;
-    border: 1px solid #dddddd;
-    border-radius: 4px;
-  }
-
-  .site-nav .menu-icon span {
-    display: block;
-    width: 18px;
-    height: 2px;
-    background: #333333;
-    margin: 4px auto;
+    line-height: 0;
   }
 
   .site-nav .trigger {
     display: none;
-    clear: both;
-    padding: 8px 12px;
     background: #ffffff;
     border: 1px solid #e5e5e5;
+    padding: 8px 15px;
   }
 
   .site-nav .nav-trigger:checked ~ .trigger {
@@ -443,5 +433,7 @@ a:hover {
   .site-nav .page-link {
     display: block;
     padding: 7px 5px;
+    margin: 0;
   }
+
 }

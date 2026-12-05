@@ -962,7 +962,9 @@ a:hover {
     font-size: 25px;
   }
 }
-/* About page with profile photograph */
+/* ========================================
+   10. About page and profile photograph
+======================================== */
 .about-layout {
   display: grid;
   grid-template-columns: 1.6fr 0.9fr;
@@ -983,6 +985,16 @@ a:hover {
   margin-top: 15px;
 }
 
+.photo-caption {
+  text-align: center;
+  color: #999999;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.4;
+  margin-top: 8px;
+  width: 100%;
+}
+
 @media screen and (max-width: 700px) {
   .about-layout {
     grid-template-columns: 1fr;
@@ -994,15 +1006,47 @@ a:hover {
     margin: 0 auto;
   }
 }
-/* About page photo caption */
-.photo-caption {
-  text-align: center;
-  color: #999999;
-  font-size: 12px;
-  font-style: italic;
-  line-height: 1.4;
-  margin-top: 8px;
-  width: 100%;
+/* ========================================
+   11. Mobile hamburger navigation
+======================================== */
+.site-nav .nav-trigger {
+  display: none;
+}
+
+.site-nav .menu-icon {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .site-nav {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    text-align: right;
+    z-index: 10;
+  }
+  .site-nav .menu-icon {
+    display: block;
+    padding: 10px;
+    cursor: pointer;
+    line-height: 0;
+  }
+  .site-nav .trigger {
+    display: none;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    padding: 8px 15px;
+  }
+  .site-nav .nav-trigger:checked ~ .trigger {
+    display: block;
+  }
+  .site-nav .page-link {
+    display: block;
+    padding: 7px 5px;
+    margin: 0;
+  }
 }
 
 /*# sourceMappingURL=main.css.map */
