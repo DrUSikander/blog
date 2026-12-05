@@ -387,3 +387,56 @@ a:hover {
   width: 100%;
 }
 
+/* Mobile hamburger navigation */
+
+.site-nav .nav-trigger {
+  display: none;
+}
+
+.site-nav .menu-icon {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+
+  .site-nav {
+    position: absolute;
+    top: 17px;
+    right: 20px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    text-align: right;
+    z-index: 10;
+  }
+
+  .site-nav .menu-icon {
+    display: block;
+    padding: 9px 10px;
+    cursor: pointer;
+  }
+
+  .site-nav .menu-icon span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #333333;
+    margin: 4px 0;
+  }
+
+  .site-nav .trigger {
+    display: none;
+    clear: both;
+    padding: 5px 12px 10px;
+  }
+
+  .site-nav .nav-trigger:checked ~ .trigger {
+    display: block;
+  }
+
+  .site-nav .page-link {
+    display: block;
+    padding: 7px 5px;
+  }
+}
+
