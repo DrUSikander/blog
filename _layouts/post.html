@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<article class="post">
+
+  <header class="post-header">
+
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+
+    <p class="post-meta">
+      {{ page.date | date: "%d %B %Y" }}
+      &nbsp; | &nbsp;
+      {% assign words = content | number_of_words %}
+      {% assign reading_time = words | divided_by: 200.0 | ceil %}
+      {% if reading_time < 1 %}
+        1 min read
+      {% else %}
+        {{ reading_time }} min read
+      {% endif %}
+    </p>
+
+    {% include share-buttons.html %}
+
+  </header>
+
+<div class="post-content">
+  {{ content }}
+</div>
+
+{% include share-buttons.html %}
+
+</article>

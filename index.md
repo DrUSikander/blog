@@ -3,23 +3,34 @@ layout: page
 title: Home
 ---
 
-<div class="home-intro">
+<div class="profile-strip">
 
-  <div class="hero">
+  <img src="{{ '/assets/images/profile-photo.jpg' | relative_url }}" alt="Portrait of Usman">
 
-    <p class="eyebrow">WELCOME TO MY BLOG</p>
+  <div class="profile-strip-text">
 
-    <h1>Ideas, notes<br>
-    &amp; everything in between.</h1>
+    <h1>Dr Usman Sikander</h1>
 
-    <p class="hero-description">
-      Hello and welcome to my blog. I write about my professional journey,
-      my experiences abroad, learnings, interests and sometimes posts photos
-      I take during my travels.
-      Thank you for visiting.
-    </p>
+    <p class="profile-role">Chartered Engineer</p>
+
+    <p class="profile-role">Advanced Composites | Materials Science | Sustainable Manufacturing</p>
+
+    <p class="profile-role">Based in the United Kingdom</p>
 
   </div>
+
+</div>
+
+<div class="home-about">
+
+  <p>
+    This is a space for sharing ideas, experiences and observations.
+    From professional reflections and lessons learned to travel,
+    photography and the occasional random thought, you'll find a
+    little bit of everything here.
+  </p>
+
+  <a href="{{ '/about/' | relative_url }}">More about me →</a>
 
 </div>
 
