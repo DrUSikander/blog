@@ -7,8 +7,6 @@ categories:
   - technology
 ---
 
-# Building My First Blog with a Little Help from AI
-
 I've wanted to have my own little corner of the internet for a while. Somewhere to share my thoughts, experiences, professional journey, travels and photographs.
 
 The only problem? I had absolutely no experience in coding or building websites!
