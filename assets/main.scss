@@ -166,3 +166,51 @@ a:hover {
     font-size: 22px;
   }
 }
+
+/* Refined homepage article layout */
+
+.latest-posts {
+  margin-top: 15px;
+}
+
+.latest-post {
+  padding: 30px 0;
+  border-bottom: 1px solid #deddd6;
+}
+
+.latest-post:first-child {
+  padding-top: 10px;
+}
+
+.latest-post h2 {
+  margin-top: 10px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.latest-post h2 a {
+  transition: color 0.2s ease;
+}
+
+.post-meta {
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.post-excerpt {
+  max-width: 650px;
+  line-height: 1.8;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
