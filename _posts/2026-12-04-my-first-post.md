@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Building My First Blog with a Little Help from AI"
+title: "Building My Blog with a Little Help from AI"
 date: 2026-12-05
 categories:
   - personal
