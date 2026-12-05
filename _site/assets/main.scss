@@ -1,0 +1,168 @@
+
+---
+---
+
+@import "minima";
+
+/* Overall appearance */
+body {
+  background: #f8f7f3;
+  color: #292a27;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Page width */
+.wrapper {
+  max-width: 780px;
+}
+
+/* Header */
+.site-header {
+  border-top: 0;
+  border-bottom: 1px solid #deddd6;
+  background: #f8f7f3;
+}
+
+.site-title {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  letter-spacing: -1px;
+  color: #292a27 !important;
+}
+
+.site-nav .page-link {
+  color: #555650;
+  font-size: 13px;
+}
+
+/* Main content */
+.page-content {
+  padding-top: 55px;
+  padding-bottom: 75px;
+}
+
+/* Homepage introduction */
+.hero {
+  padding: 55px 0 70px;
+}
+
+.eyebrow {
+  color: #89877d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: normal;
+  letter-spacing: -1.5px;
+  line-height: 1.25;
+  color: #292a27;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: #77766f;
+  font-size: 16px;
+}
+
+/* Section headings */
+.section-heading {
+  border-top: 1px solid #deddd6;
+  padding-top: 25px;
+  margin-bottom: 30px;
+}
+
+.section-heading span {
+  color: #89877d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Latest posts */
+.latest-post {
+  padding: 25px 0;
+  border-bottom: 1px solid #deddd6;
+}
+
+.latest-post h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  letter-spacing: -0.5px;
+  margin: 8px 0;
+}
+
+.latest-post h2 a {
+  color: #292a27;
+  text-decoration: none;
+}
+
+.latest-post h2 a:hover {
+  color: #77766f;
+}
+
+.post-meta {
+  color: #89877d;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.post-excerpt {
+  color: #77766f;
+  font-size: 15px;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #686d60;
+  font-size: 13px;
+}
+
+/* Links */
+a {
+  color: #686d60;
+}
+
+a:hover {
+  color: #292a27;
+  text-decoration: none;
+}
+
+/* Copyright */
+.copyright {
+  text-align: center;
+  padding: 20px 15px;
+  color: #89877d;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  border-top: 1px solid #deddd6;
+  background: #f8f7f3;
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .hero {
+    padding: 40px 0 55px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .page-content {
+    padding-top: 35px;
+  }
+
+  .latest-post h2 {
+    font-size: 22px;
+  }
+}
