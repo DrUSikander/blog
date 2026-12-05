@@ -533,3 +533,21 @@ body.home .page-content h1.page-heading {
     font-size: 11px;
   }
 }
+
+/* Ensure homepage profile image keeps its intended dimensions */
+.profile-strip img {
+  display: block !important;
+  width: 135px !important;
+  height: 150px !important;
+  max-width: 135px !important;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 600px) {
+  .profile-strip img {
+    width: 95px !important;
+    height: 110px !important;
+    max-width: 95px !important;
+  }
+}
