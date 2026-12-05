@@ -1,159 +1,176 @@
+
 ---
 ---
 
 @import "minima";
 
-/* Overall appearance */
-
+/* Global appearance */
 body {
-  background: #f8f7f3;
-  color: #292a27;
-  font-family: -apple-system, BlinkMacSystemFont,
-    "Segoe UI", sans-serif;
+  background: #fafafa;
+  color: #292929;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Content width */
+.wrapper {
+  max-width: 900px;
 }
 
 /* Header */
-
 .site-header {
   border-top: 0;
-  border-bottom: 1px solid #deddd6;
+  border-bottom: 1px solid #eeeeee;
+  background: #fafafa;
 }
 
 .site-title {
-  font-family: Georgia, serif;
-  font-weight: bold;
-  letter-spacing: -1px;
-  color: #292a27 !important;
+  color: #222222 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
 }
 
 .site-nav .page-link {
-  color: #555650;
+  color: #666666;
   font-size: 13px;
+  font-weight: 500;
 }
 
 /* Main content */
-
 .page-content {
   padding-top: 65px;
-  padding-bottom: 80px;
-}
-
-.wrapper {
-  max-width: 780px;
+  padding-bottom: 75px;
 }
 
 /* Homepage introduction */
-
 .hero {
-  padding: 65px 0 75px;
+  padding: 65px 0 80px;
 }
 
 .eyebrow {
-  color: #89877d;
+  color: #888888;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 3px;
+  letter-spacing: 2.5px;
   margin-bottom: 25px;
 }
 
 .hero h1 {
-  font-family: Georgia, serif;
-  font-size: 46px;
-  font-weight: normal;
-  letter-spacing: -1.5px;
-  line-height: 1.25;
-  color: #292a27;
+  color: #222222;
+  font-size: 52px;
+  font-weight: 650;
+  letter-spacing: -2.5px;
+  line-height: 1.15;
   margin-bottom: 25px;
 }
 
 .hero-description {
-  max-width: 480px;
-  color: #77766f;
+  max-width: 500px;
+  color: #777777;
   font-size: 16px;
 }
 
-/* Section heading */
-
+/* Section headings */
 .section-heading {
-  border-top: 1px solid #deddd6;
+  border-top: 1px solid #eeeeee;
   padding-top: 25px;
   margin-bottom: 30px;
 }
 
 .section-heading span {
-  color: #89877d;
+  color: #888888;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 2px;
 }
 
-/* Blog posts */
-
-.post-list-heading {
-  display: none;
+/* Latest posts */
+.latest-post {
+  padding: 25px 0;
+  border-bottom: 1px solid #eeeeee;
 }
 
-.post-list li {
-  border-bottom: 1px solid #deddd6;
-  padding: 15px 0;
+.latest-post h2 {
+  margin: 8px 0;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
 }
 
-.post-link {
-  font-family: Georgia, serif;
-  font-size: 24px;
-  color: #292a27;
+.latest-post h2 a {
+  color: #252525;
+  text-decoration: none;
+}
+
+.latest-post h2 a:hover {
+  color: #777777;
 }
 
 .post-meta {
-  color: #89877d;
+  color: #999999;
   font-size: 11px;
   letter-spacing: 1px;
 }
 
-/* Links */
+.post-excerpt {
+  color: #777777;
+  font-size: 15px;
+}
 
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Links */
 a {
-  color: #686d60;
+  color: #444444;
 }
 
 a:hover {
-  color: #292a27;
+  color: #888888;
   text-decoration: none;
 }
 
-
-/* Minimal copyright footer */
-
-.site-footer {
-  display: block;
-  border-top: 1px solid #deddd6;
-  background: #f8f7f3;
-  padding: 0;
-  margin-top: 30px;
-}
-
-.footer-bottom {
-  text-align: center;
-  padding: 22px 0;
+/* Copyright */
+.copyright {
+  border-top: 1px solid #eeeeee;
+  background: #fafafa;
+  padding: 22px 15px;
+  color: #999999;
   font-size: 11px;
-  letter-spacing: 0.5px;
-  color: #89877d;
+  letter-spacing: 0.4px;
+  text-align: center;
 }
 
 /* Mobile */
-
 @media screen and (max-width: 600px) {
+  .wrapper {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .page-content {
+    padding-top: 35px;
+  }
+
   .hero {
     padding: 40px 0 55px;
   }
 
   .hero h1 {
-    font-size: 34px;
+    font-size: 37px;
+    letter-spacing: -1.5px;
   }
 
-  .page-content {
-    padding-top: 35px;
+  .latest-post h2 {
+    font-size: 21px;
   }
 }
