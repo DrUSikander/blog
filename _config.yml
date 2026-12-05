@@ -9,8 +9,8 @@ baseurl: "/blog"
 author: "DrUSikander"
 
 header_pages:
-  - about.md
   - posts.md
+  - about.md
 
 markdown: kramdown
 
