@@ -10,7 +10,7 @@ categories:
 I've wanted to have my own little corner of the internet for a while. Somewhere to share my thoughts, experiences, professional journey, travels and photographs.
 
 The only problem? I had absolutely no experience in coding or building websites!
-
+u
 I wasn't quite sure where to begin, but I decided to give it a go with the help of ChatGPT.
 
 ## From an idea to a website
