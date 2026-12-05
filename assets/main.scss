@@ -306,3 +306,13 @@ a:hover {
     font-size: 25px;
   }
 }
+
+/* Hide the Home page title */
+.home .page-heading {
+  display: none;
+}
+
+/* Hide the Posts page title */
+.page-posts .page-heading {
+  display: none;
+}
