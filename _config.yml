@@ -13,3 +13,7 @@ header_pages:
   - posts.md
 
 markdown: kramdown
+
+exclude:
+  - POST-TEMPLATE.md
+  - POST-TEMPLATE copy.md
