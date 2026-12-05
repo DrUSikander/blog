@@ -389,6 +389,8 @@ a:hover {
 
 /* Mobile hamburger navigation */
 
+/* Mobile hamburger navigation */
+
 .site-nav .nav-trigger {
   display: none;
 }
@@ -404,30 +406,34 @@ a:hover {
     top: 17px;
     right: 20px;
     background: #ffffff;
-    border: 1px solid #e5e5e5;
-    border-radius: 4px;
+    border: none;
     text-align: right;
     z-index: 10;
   }
 
   .site-nav .menu-icon {
     display: block;
-    padding: 9px 10px;
+    width: 24px;
+    padding: 8px;
     cursor: pointer;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
   }
 
   .site-nav .menu-icon span {
     display: block;
-    width: 20px;
+    width: 18px;
     height: 2px;
     background: #333333;
-    margin: 4px 0;
+    margin: 4px auto;
   }
 
   .site-nav .trigger {
     display: none;
     clear: both;
-    padding: 5px 12px 10px;
+    padding: 8px 12px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
   }
 
   .site-nav .nav-trigger:checked ~ .trigger {
@@ -439,4 +445,3 @@ a:hover {
     padding: 7px 5px;
   }
 }
-
