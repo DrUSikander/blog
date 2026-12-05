@@ -14,7 +14,7 @@ title: Home
     Hello and welcome to my blog. I write about my professional journey, 
     my experiences abroad, learnings, interests and sometimes posts photos 
     I take during my travels. 
-
+    &amp;
     Thank you for visiting. 
   </p>
 
